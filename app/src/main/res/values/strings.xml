@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My First App</string>
+    <string-array name="kota">
+        <item>Yogyakarta</item>
+        <item>Jakarta</item>
+        <item>Surabaya</item>
+        <item>Bandung</item>
+    </string-array>
+</resources>
